@@ -23,13 +23,13 @@ and remember for us. To be trusted with that, an agent needs three things a chat
   on request.
 
 These pieces run on your own machine, and they are open source, so anyone can check how they work and use each one on
-its own. llachat is the agent we build on top of them.
+its own. llachat is the agent we are building on top of them.
 
 ### Products
 
 | | what it is | status |
 |---|---|---|
-| **llachat** | The personal agent you talk to, built on llav, llavRAG and llav-memory. | invite-only test · [llachat.com](https://llachat.com) |
+| **llachat** | The personal agent you talk to, which we are building on llav, llavRAG and llav-memory. | invite-only test · [llachat.com](https://llachat.com) |
 | **llav** | Decision models. Every question gets a probability, so software acts only when it is confident. | open llav 4B, Apache-2.0 · llav Pro, our larger decision model as a managed service: coming soon |
 | **llavRAG** | Open-source evidence retrieval. It follows the evidence over rounds, and every step is a llav decision you can audit, on your own machine. | open source, Apache-2.0 |
 | **llav-memory** | Open-source long-term memory for agents. It remembers each user, updates and forgets, truly deletes on request, and runs locally. | Coming soon in December |
