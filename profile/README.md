@@ -7,18 +7,18 @@
   </picture>
 </p>
 
-**LLav Lab** builds the **lla ecosystem**: the judgment, evidence and memory that personal agents need, built light,
-private and trustworthy.
+**LLav Lab** builds the **lla ecosystem**: the judgment, evidence and memory that personal agents need, private and
+trustworthy.
 
 ### Why we build it
 
 Personal agents are becoming the entry point to everything people do online. They will read for us, decide with us
 and remember for us. To be trusted with that, an agent needs three things a chatbot does not have:
 
-- **Judgment it can measure.** llav models answer every question with a probability, so an agent acts on its own only
-  when it is confident and asks a person when it is not.
+- **Judgment it can measure.** llav models return decisions with a probability for each question, so an agent acts on
+  its own only when it is confident and asks a person when it is not.
 - **Evidence it can show.** llavRAG finds what an answer rests on, follows it from document to document, and logs
-  every step for review.
+  every judgment for review.
 - **Memory that people control.** llav-memory remembers each person, keeps facts current, forgets, and truly deletes
   on request.
 
@@ -30,8 +30,8 @@ its own. llachat is the agent we are building on top of them.
 | | what it is | status |
 |---|---|---|
 | **llachat** | The personal agent you talk to, which we are building on llav, llavRAG and llav-memory. | invite-only test · [llachat.com](https://llachat.com) |
-| **llav** | Decision models. Every question gets a probability, so software acts only when it is confident. | open llav 4B, Apache-2.0 · llav Pro, our larger decision model as a managed service: coming soon |
-| **llavRAG** | Open-source evidence retrieval. It follows the evidence over rounds, and every step is a llav decision you can audit, on your own machine. | open source, Apache-2.0 |
+| **llav** | Decision models. They return decisions with a probability for each question, so software acts only when it is confident. | open llav 4B, Apache-2.0 · llav Pro, our flagship decision model (managed API, waitlist) |
+| **llavRAG** | Open-source evidence retrieval. It follows the evidence over rounds, with each passage judged by llav with a probability you can audit, on your own machine. | open source, Apache-2.0 |
 | **llav-memory** | Open-source long-term memory for agents. It remembers each user, updates and forgets, truly deletes on request, and runs locally. | Coming soon in December |
 
 ### Open source
@@ -44,7 +44,7 @@ its own. llachat is the agent we are building on top of them.
 | **llav-memory** | long-term memory for agents | Coming soon in December |
 
 The method behind llavRAG and llav 4B, with its held-out evaluation and limitations, is in the paper:
-[*Retrieval as Evidence-Conditioned Decisions*](https://llav.app/llavrag#paper).
+[*llavRAG: Evidence-Conditioned Multi-Hop Retrieval with an Open 4B Decision Model*](https://llav.app/llavrag#paper).
 
 ### Get involved
 
